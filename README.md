@@ -1,16 +1,29 @@
-# React + Vite
+# ₿ The Coins Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 실시간 코인 시세를 확인하고 USD를 다양한 암호화폐로 즉시 변환해볼 수 있는 웹 애플리케이션입니다.
 
-Currently, two official plugins are available:
+## Live Demo
+**[🔗 웹사이트 방문하기](https://sebinjeong.github.io/my-coinconverter-app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 주요 기능 (Key Features)
 
-## React Compiler
+- **실시간 시세 연동**: CoinPaprika API를 사용하여 최신 암호화폐 가격 정보를 가져옵니다.
+- **스마트 변환**: USD 금액 입력 시 선택한 코인으로 즉시 환산된 결과를 보여줍니다.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+##  사용 기술 (Tech Stack)
 
-## Expanding the ESLint configuration
+- **Frontend**: React (Functional Components, Hooks)
+- **State Management**: `useState`, `useEffect`
+- **Styling**: CSS Modules (scoped CSS for component-level styling)
+- **Deployment**: GitHub Pages (`gh-pages`)
+- **API**: [CoinPaprika API](https://api.coinpaprika.com/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 프로젝트 구조 (Project Structure)
+
+```text
+src/
+ ┣ css/
+ ┃ ┣ App.module.css             # 전체 레이아웃 및 배경 스타일
+ ┃ ┗ CoinConverter.module.css   # 컨버터 박스 및 애니메이션 스타일
+ ┣ App.jsx                      # 메인 로직 및 코인 변환 시스템
+ ┗ main.jsx                     # 리액트 엔트리 포인트
